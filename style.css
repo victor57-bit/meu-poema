@@ -1,0 +1,33 @@
+body{
+    background-image: url('OIP.webp');
+    background-size: cover;
+}
+.poema-container{
+    position: absolute;
+    background:linear-gradient(#ffffff34,#ffffff27);
+    backdrop-filter: blur(7px);
+    border: 1px solid #ffffff3b;
+    box-shadow: 0 8px 32px #00000040;
+    border-radius: 10px;
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    padding: 16px;
+    right: 39%;
+    top: 30%;
+}
+.poema-title{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.rodape{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #0000008c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
